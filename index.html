@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Our Secret Studio</h1>
+</head>
+<body style="text-align:center; font-family:arial; background:#111; color:white;">
+
+  <h1>Our Secret Studio</h1>
+  <p>Art, games, and creatures you can pet. </p>
+
+  <img id="pet"
+       src="https://placekitten.com/200/200"
+       style="cursor:pointer;"
+       width="200">
+  <p>Pets: <span id="count">0</span></p>
+
+  <script>
+    let pets = 0;
+    document.getElementById("pet").onclick = () => {
+      pets++;
+      document.getElementById("count").innerText = pets;
+    };
+  </script>
+
+</body>
+</html>
